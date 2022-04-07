@@ -1,0 +1,29 @@
+{
+  "entries": [
+    "./components/my-component/my-component.js",
+    "./components/wc-average/wc-average.js",
+    "./components/wc-block-title/wc-block-title.js",
+    "./components/wc-button/wc-button.js",
+    "./components/wc-five-stars/wc-five-stars.js",
+    "./components/wc-footer/wc-footer.js",
+    "./components/wc-header/wc-header.js",
+    "./components/wc-like/wc-like.js",
+    "./components/wc-logo/wc-logo.js",
+    "./components/wc-page-title/wc-page-title.js",
+    "./components/wc-play-trailer/wc-play-trailer.js",
+    "./components/wc-post-card/wc-post-card.js",
+    "./components/wc-posts-grid/wc-posts-grid.js",
+    "./components/wc-search-input/wc-search-input.js",
+    "./components/wc-slider/wc-slider.js",
+    "./components/wc-star/wc-star.js",
+    "./components/wc-top-detail/wc-top-detail.js",
+    "./components/wc-video-overlay/wc-video-overlay.js"
+  ],
+  "compiler": {
+    "name": "@stencil/core",
+    "version": "2.14.2",
+    "typescriptVersion": "4.5.4"
+  },
+  "collections": [],
+  "bundles": []
+}

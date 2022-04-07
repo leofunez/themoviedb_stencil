@@ -1,0 +1,68 @@
+[
+    {
+        "__typename": "PostTypes",
+        "id": "634649",
+        "title": "Spider-Man: No Way Home",
+        "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+        "poster_path": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+        "profile_path": null,
+        "vote_average": 8.2,
+        "media_type": "movie",
+        "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg"
+    },
+    {
+        "__typename": "PostTypes",
+        "id": "508947",
+        "title": "Turning Red",
+        "overview": "Thirteen-year-old Mei is experiencing the awkwardness of being a teenager with a twist – when she gets too excited, she transforms into a giant red panda.",
+        "poster_path": "https://image.tmdb.org/t/p/w500/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg",
+        "profile_path": null,
+        "vote_average": 7.4,
+        "media_type": "movie",
+        "backdrop_path": "/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg"
+    },
+    {
+        "__typename": "PostTypes",
+        "id": "696806",
+        "title": "The Adam Project",
+        "overview": "After accidentally crash-landing in 2022, time-traveling fighter pilot Adam Reed teams up with his 12-year-old self on a mission to save the future.",
+        "poster_path": "https://image.tmdb.org/t/p/w500/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg",
+        "profile_path": null,
+        "vote_average": 7,
+        "media_type": "movie",
+        "backdrop_path": "/ewUqXnwiRLhgmGhuksOdLgh49Ch.jpg"
+    },
+    {
+        "__typename": "PostTypes",
+        "id": "414906",
+        "title": "The Batman",
+        "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+        "poster_path": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+        "profile_path": null,
+        "vote_average": 8,
+        "media_type": "movie",
+        "backdrop_path": "/5P8SmMzSNYikXpxil6BYzJ16611.jpg"
+    },
+    {
+        "__typename": "PostTypes",
+        "id": "921655",
+        "title": "Rescued by Ruby",
+        "overview": "Chasing his dream to join an elite K-9 unit, a state trooper partners with a fellow underdog: clever but naughty shelter pup Ruby. Based on a true story.",
+        "poster_path": "https://image.tmdb.org/t/p/w500/tPlJEodEn0SSV4avo8KSawtlTlN.jpg",
+        "profile_path": null,
+        "vote_average": 0,
+        "media_type": "movie",
+        "backdrop_path": "/zQG1FYDqoWo2hYhE5GVZ1yrWSfh.jpg"
+    },
+    {
+        "__typename": "PostTypes",
+        "id": "113566",
+        "title": null,
+        "overview": "In the near future after a bitter civil war leaves Manhattan a demilitarized zone (DMZ), destroyed and isolated from the rest of the world, fierce medic Alma Ortega sets out on a harrowing journey to find the son she lost in the evacuation of New York City at the onset of the conflict. Standing in her way are gangs, militias, demagogues and warlords, including Parco Delgado, the popular — and deadly — leader of one of the most powerful gangs in the DMZ.",
+        "poster_path": "https://image.tmdb.org/t/p/w500/wnug9DhsenurS5dWCypjZSRFnH6.jpg",
+        "profile_path": null,
+        "vote_average": 0,
+        "media_type": "tv",
+        "backdrop_path": "/fUjATGfykF0EU57DhMDkIXqQlc5.jpg"
+    }
+]

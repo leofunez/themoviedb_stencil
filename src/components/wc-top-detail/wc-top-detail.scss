@@ -1,0 +1,134 @@
+@import "../../scss/_colors";
+
+.top-detail {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    padding: 200px 0 100px;
+    max-width: initial;
+
+    &__content {
+        height: 100%;
+        position: relative;
+        padding: 200px 0;
+    }
+
+    &:before,
+    &:after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+    }
+
+    &:before {
+        background-color: $DARKEST+A1;
+        background-image: linear-gradient(to bottom, #0205C48F, #FF004DCF);
+        z-index: 1;
+        opacity: 0.6;
+    }
+
+    &:after {
+        background-image: linear-gradient(to top, $DARKEST 10%, transparent);
+        z-index: 1;
+        height: 50%;
+        top: auto;
+        bottom: 0;
+    }
+
+    &__background {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        top: 0;
+        left: 0;
+        opacity: 0.6;
+        object-fit: cover;
+    }
+
+    &__info {
+        z-index: 2;
+        position: relative;
+        width: min(100%, 980px);
+        margin-inline: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__header,
+    &__footer,
+    &__play-trailer {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+    }
+
+    &__footer {
+        margin: 40px 0 0 0;
+
+        wc-like {
+            width: 32px;
+            height: 32px;
+        }
+    }
+
+    &__play-trailer {
+        margin: 0;
+    }
+
+    &__type {
+        color: $WHITE;
+        background-color: $RED;
+        width: max-content;
+        padding: 5px 10px;
+        border-radius: 5px;
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 12px;
+        margin: 0 15px 4px 0;
+    }
+
+    &__title {
+        margin: 15px 0 10px;
+        font-size: 40px;
+    }
+
+    &__tagline {
+        font-size: 22px;
+        font-weight: 600;
+        margin: 0 0 20px;
+    }
+
+    &__overview {
+        font-size: 16px;
+        line-height: 1.4;
+        margin: 0 0 20px;
+    }
+
+    &__divider {
+        margin: 0 10px;
+    }
+
+    @media screen and (min-width: 580px) {
+        padding-bottom: 150px;
+        
+        &__title {
+            font-size: 50px;
+        }
+    }
+
+    @media screen and (min-width: 1280px) {
+        padding-bottom: 200px;
+
+        &__title {
+            font-size: 60px;
+        }
+    }
+}

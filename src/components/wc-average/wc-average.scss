@@ -1,0 +1,49 @@
+@import "../../scss/_colors";
+
+.average {
+    width: 48px;
+    height: 48px;
+    position: relative;
+
+    &__outer {
+        height: 48px;
+        width: 48px;
+        border-radius: 50%;
+        background-color: $DARK_LIGTH;
+    }
+    
+    &__inner {
+        height: 47px;
+        width: 47px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    &__number {
+        font-weight: 600;
+        color: $WHITE;
+        font-size: 12px;
+    }
+
+    &__percentage {
+        font-size: 8px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    svg {
+        position: absolute;
+        left: -6px;
+        top: -6px;
+        transform: rotate(-90deg);
+    }
+
+    circle {
+        fill: none;
+        stroke-width: 3px;
+        stroke-dasharray: 140;
+        transition: all 2s ease-in-out;
+    }
+}

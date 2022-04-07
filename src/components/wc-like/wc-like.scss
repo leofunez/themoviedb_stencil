@@ -1,0 +1,41 @@
+.like {
+    position: relative;
+    background: none;
+    cursor: pointer;
+    border: 0;
+    padding: 0;
+    opacity: 1;
+    transition: all 0.2s ease-in-out;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+
+    &:hover {
+        animation-name: scaleHeart;
+        animation-iteration-count: infinite;
+        animation-duration: 1s;
+    }
+
+    &--is-absolute {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+}
+
+@keyframes scaleHeart {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

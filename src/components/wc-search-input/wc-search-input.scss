@@ -1,0 +1,110 @@
+@import "../../scss/_colors";
+
+.search-input {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    height: 50px;
+
+    &__submit {
+        position: absolute;
+        height: 36px;
+        width: 36px;
+        background-color: transparent;
+        right: 14px;
+        top: 7px;
+        z-index: 1;
+        opacity: 0.4;
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        border: 0;
+        padding: 0;
+
+        &:before,
+        &:after {
+            content: "";
+            position: absolute;
+
+        }
+
+        &:before {
+            border-radius: 50%;
+            border: 3px solid $DARKEST;
+            height: 12px;
+            width: 12px;
+            top: 7px;
+            right: 4px;
+        }
+
+        &:after {
+            width: 3px;
+            height: 8px;
+            top: 21px;
+            right: 20px;
+            transform: rotate(40deg);
+            background-color: $DARKEST;
+            border-radius: 2px;
+        }
+    }
+
+    &__error {
+        position: absolute;
+        top: 55px;
+        right: 0;
+        color: $RED;
+    }
+
+    .input {
+        width: 100%;
+        padding-right: 40px;
+        position: absolute;
+    }
+
+    &--is-on-menu {
+        .search-input {
+            &__submit {
+                opacity: 1;
+                border-color: $WHITE;
+                
+                &:before {
+                    border-color: $WHITE;
+                }
+
+                &:after {
+                    background-color: $WHITE;
+                }
+            }
+        }
+
+        .input {
+            display: none;
+            width: 320px;
+        }
+    }
+
+    @media screen and (min-width: 1280px) {
+        .search-input {
+            &__submit {
+                border-color: $DARKEST;
+                opacity: 0.3;
+    
+                &:hover {
+                    opacity: 0.4;
+                }
+                
+                &:before {
+                    border-color: $DARKEST;
+                }
+
+                &:after {
+                    background-color: $DARKEST;
+                }
+            }
+        }
+
+        .input {
+            position: relative;
+            display: block;
+        }
+    }
+}

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1649351664306" clover="3.2.0">
-  <project timestamp="1649351664306" name="All files">
+<coverage generated="1649369217733" clover="3.2.0">
+  <project timestamp="1649369217733" name="All files">
     <metrics statements="215" coveredstatements="192" conditionals="174" coveredconditionals="133" methods="71" coveredmethods="67" elements="460" coveredelements="392" complexity="0" loc="215" ncloc="215" packages="16" files="18" classes="18"/>
     <package name="components.wc-five-stars">
       <metrics statements="11" coveredstatements="11" conditionals="22" coveredconditionals="21" methods="3" coveredmethods="3"/>

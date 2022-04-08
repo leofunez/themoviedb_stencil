@@ -12,9 +12,11 @@ export declare class WC_PostCard {
   knowFor: string;
   componentWillLoad(): void;
   componentDidLoad(): void;
+  componentDidUpdate(): void;
   dataStringPropChanged(): void;
   likePostHandler(): void;
   togglePostCardClick: EventEmitter<any>;
   onPostClickHandler(): void;
+  updateIsFavoriteState(): void;
   render(): any;
 }

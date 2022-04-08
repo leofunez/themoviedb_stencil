@@ -1,4 +1,4 @@
-import { r as registerInstance, h } from './index-974bbbfc.js';
+import { r as registerInstance, h } from './index-ff8c6b1c.js';
 import { P as PATHS } from './paths-a302f498.js';
 import { d as dateFormat } from './date-format-a9c5e372.js';
 import { s as storagePost, c as checkStoragePost } from './storage-post-24ff36cb.js';

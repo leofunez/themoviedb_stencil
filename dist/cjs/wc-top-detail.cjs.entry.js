@@ -2,7 +2,7 @@
 
 Object.defineProperty(exports, '__esModule', { value: true });
 
-const index = require('./index-8e8e6753.js');
+const index = require('./index-afa8e8dd.js');
 const paths = require('./paths-540218ae.js');
 const dateFormat = require('./date-format-da531dbd.js');
 const storagePost = require('./storage-post-d4c35f30.js');

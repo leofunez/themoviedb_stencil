@@ -14,12 +14,15 @@ export class WC_PostCard {
   componentWillLoad() {
     var _a;
     this.dataStringPropChanged();
-    this.isFavorite = checkStoragePost(this.postType, this.postId);
+    this.updateIsFavoriteState();
     const knowForString = ((_a = this.data.known_for) === null || _a === void 0 ? void 0 : _a.map((item) => item.title || item.name).join(", ")) || `${this.data.character}`;
     this.knowFor = this.postType === "person" ? knowForString : "";
   }
   componentDidLoad() {
-    this.isFavorite = checkStoragePost(this.postType, this.postId);
+    this.updateIsFavoriteState();
+  }
+  componentDidUpdate() {
+    this.updateIsFavoriteState();
   }
   // Methods
   dataStringPropChanged() {
@@ -39,6 +42,9 @@ export class WC_PostCard {
       postType: this.postType
     };
     this.togglePostCardClick.emit(params);
+  }
+  updateIsFavoriteState() {
+    this.isFavorite = checkStoragePost(this.postType, this.postId);
   }
   render() {
     const likeSizeStyle = {

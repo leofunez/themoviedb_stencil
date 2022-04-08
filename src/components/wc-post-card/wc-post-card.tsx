@@ -29,14 +29,18 @@ export class WC_PostCard {
     // Lifecycle
     componentWillLoad() {
         this.dataStringPropChanged()
-        this.isFavorite = checkStoragePost(this.postType, this.postId)
+        this.updateIsFavoriteState()
 
         const knowForString = this.data.known_for?.map((item: PostTypes) => item.title || item.name).join(", ") || `${this.data.character}`
         this.knowFor = this.postType === "person" ? knowForString : ""
     }
 
     componentDidLoad() {
-        this.isFavorite = checkStoragePost(this.postType, this.postId)
+        this.updateIsFavoriteState()
+    }
+
+    componentDidUpdate() {
+        this.updateIsFavoriteState()
     }
 
     // Methods
@@ -67,6 +71,10 @@ export class WC_PostCard {
             postType: this.postType
         }
         this.togglePostCardClick.emit(params)
+    }
+
+    updateIsFavoriteState(): void {
+        this.isFavorite = checkStoragePost(this.postType, this.postId)
     }
 
     render() {

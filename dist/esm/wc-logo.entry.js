@@ -1,4 +1,4 @@
-import { r as registerInstance, h } from './index-974bbbfc.js';
+import { r as registerInstance, h } from './index-ff8c6b1c.js';
 import { C as COLORS } from './colors.constant-0810819b.js';
 
 const WC_Logo = class {

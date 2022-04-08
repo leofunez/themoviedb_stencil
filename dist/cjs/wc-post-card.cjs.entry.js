@@ -2,7 +2,7 @@
 
 Object.defineProperty(exports, '__esModule', { value: true });
 
-const index = require('./index-8e8e6753.js');
+const index = require('./index-afa8e8dd.js');
 const storagePost = require('./storage-post-d4c35f30.js');
 const dateFormat = require('./date-format-da531dbd.js');
 
@@ -22,12 +22,15 @@ const WC_PostCard = class {
   componentWillLoad() {
     var _a;
     this.dataStringPropChanged();
-    this.isFavorite = storagePost.checkStoragePost(this.postType, this.postId);
+    this.updateIsFavoriteState();
     const knowForString = ((_a = this.data.known_for) === null || _a === void 0 ? void 0 : _a.map((item) => item.title || item.name).join(", ")) || `${this.data.character}`;
     this.knowFor = this.postType === "person" ? knowForString : "";
   }
   componentDidLoad() {
-    this.isFavorite = storagePost.checkStoragePost(this.postType, this.postId);
+    this.updateIsFavoriteState();
+  }
+  componentDidUpdate() {
+    this.updateIsFavoriteState();
   }
   // Methods
   dataStringPropChanged() {
@@ -47,6 +50,9 @@ const WC_PostCard = class {
       postType: this.postType
     };
     this.togglePostCardClick.emit(params);
+  }
+  updateIsFavoriteState() {
+    this.isFavorite = storagePost.checkStoragePost(this.postType, this.postId);
   }
   render() {
     const likeSizeStyle = {

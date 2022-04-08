@@ -1,6 +1,6 @@
 'use strict';
 
-const index = require('./index-8e8e6753.js');
+const index = require('./index-afa8e8dd.js');
 
 /*
  Stencil Client Patch Browser v2.14.2 | MIT Licensed | https://stenciljs.com

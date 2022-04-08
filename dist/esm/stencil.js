@@ -1,4 +1,4 @@
-import { p as promiseResolve, b as bootstrapLazy } from './index-974bbbfc.js';
+import { p as promiseResolve, b as bootstrapLazy } from './index-ff8c6b1c.js';
 
 /*
  Stencil Client Patch Browser v2.14.2 | MIT Licensed | https://stenciljs.com

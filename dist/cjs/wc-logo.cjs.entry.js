@@ -2,7 +2,7 @@
 
 Object.defineProperty(exports, '__esModule', { value: true });
 
-const index = require('./index-8e8e6753.js');
+const index = require('./index-afa8e8dd.js');
 const colors_constant = require('./colors.constant-3e2e9326.js');
 
 const WC_Logo = class {

@@ -1,4 +1,4 @@
-import { r as registerInstance, h } from './index-974bbbfc.js';
+import { r as registerInstance, h } from './index-ff8c6b1c.js';
 
 function format(first, middle, last) {
   return (first || '') + (middle ? ` ${middle}` : '') + (last ? ` ${last}` : '');

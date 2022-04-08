@@ -76,7 +76,7 @@ export class WC_Slider {
 
                                 <div class="posts-slider__info">
                                     {post.media_type && <span class="posts-slider__type">{post.media_type === "tv" ? "TV Show" : post.media_type}</span>}
-                                    <h2 class="posts-slider__title">{post.title || post.name}</h2>
+                                    <h2 class="posts-slider__title">{post.title}{post.name}</h2>
                                     <p class="posts-slider__description">{post?.overview}</p>
 
                                     <wc-five-stars average={post.vote_average} size="medium"></wc-five-stars>

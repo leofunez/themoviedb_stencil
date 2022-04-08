@@ -35,7 +35,7 @@ export class WC_PostCard {
         this.knowFor = this.postType === "person" ? knowForString : ""
     }
 
-    componentDidUpdate() {
+    componentDidLoad() {
         this.isFavorite = checkStoragePost(this.postType, this.postId)
     }
 
@@ -48,7 +48,7 @@ export class WC_PostCard {
         }
     }
 
-    @Listen("toggleLikeClick", { target: "body" })
+    @Listen("toggleLikeClick")
     likePostHandler(): void {
         this.isFavorite = !this.isFavorite
         storagePost(this.postType, this.postId)

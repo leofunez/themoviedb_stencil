@@ -11,7 +11,7 @@ export declare class WC_PostCard {
   date: string;
   knowFor: string;
   componentWillLoad(): void;
-  componentDidUpdate(): void;
+  componentDidLoad(): void;
   dataStringPropChanged(): void;
   likePostHandler(): void;
   togglePostCardClick: EventEmitter<any>;

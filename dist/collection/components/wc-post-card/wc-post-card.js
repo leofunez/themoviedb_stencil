@@ -18,7 +18,7 @@ export class WC_PostCard {
     const knowForString = ((_a = this.data.known_for) === null || _a === void 0 ? void 0 : _a.map((item) => item.title || item.name).join(", ")) || `${this.data.character}`;
     this.knowFor = this.postType === "person" ? knowForString : "";
   }
-  componentDidUpdate() {
+  componentDidLoad() {
     this.isFavorite = checkStoragePost(this.postType, this.postId);
   }
   // Methods
@@ -190,7 +190,7 @@ export class WC_PostCard {
   static get listeners() { return [{
       "name": "toggleLikeClick",
       "method": "likePostHandler",
-      "target": "body",
+      "target": undefined,
       "capture": false,
       "passive": false
     }]; }

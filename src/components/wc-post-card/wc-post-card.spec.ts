@@ -55,13 +55,14 @@ describe("WC Post Card", () => {
                 <wc-post-card 
                     data-string='${dataString}' 
                     size='medium'
+                    is-featured='${true}'
                 ></wc-post-card>
             `
         })
         root.shadowRoot.querySelector("article").click()
         
         expect(root).toEqualHtml(`
-            <wc-post-card data-string="{&quot;id&quot;:508947,&quot;title&quot;:&quot;Turning Red&quot;,&quot;overview&quot;:&quot;This is the overview&quot;,&quot;poster_path&quot;:&quot;https://image.tmdb.org/t/p/w500/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg&quot;,&quot;profile_path&quot;:null,&quot;vote_average&quot;:7.5,&quot;media_type&quot;:null,&quot;backdrop_path&quot;:&quot;/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg&quot;,&quot;release_date&quot;:&quot;2022-02-20&quot;}" size="medium">
+            <wc-post-card data-string="{&quot;id&quot;:508947,&quot;title&quot;:&quot;Turning Red&quot;,&quot;overview&quot;:&quot;This is the overview&quot;,&quot;poster_path&quot;:&quot;https://image.tmdb.org/t/p/w500/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg&quot;,&quot;profile_path&quot;:null,&quot;vote_average&quot;:7.5,&quot;media_type&quot;:null,&quot;backdrop_path&quot;:&quot;/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg&quot;,&quot;release_date&quot;:&quot;2022-02-20&quot;}" is-featured="true" size="medium">
                 <mock:shadow-root>
                     <article class="post-card post-card--is-medium">
                         <wc-like isabsolute="" padding-style="10px 10px 7px 7px" size="40"></wc-like>
@@ -75,9 +76,12 @@ describe("WC Post Card", () => {
                                 <time class="post-card__date">
                                     Feb 20th, 2022
                                 </time>
-                                <h2 class="post-card__title">
+                                <h2 class="post-card__title post-card__title--is-featured">
                                     Turning Red
                                 </h2>
+                                <p class="post-card__description">
+                                    This is the overview
+                                </p>
                             </div>
                         </a>
                     </article>

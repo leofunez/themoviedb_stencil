@@ -23,30 +23,30 @@
         <div class='clearfix'>
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">100% </span>
+                <span class="strong">92.3% </span>
                 <span class="quiet">Statements</span>
-                <span class='fraction'>26/26</span>
+                <span class='fraction'>24/26</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">83.78% </span>
+                <span class="strong">89.18% </span>
                 <span class="quiet">Branches</span>
-                <span class='fraction'>31/37</span>
+                <span class='fraction'>33/37</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">100% </span>
+                <span class="strong">87.5% </span>
                 <span class="quiet">Functions</span>
-                <span class='fraction'>8/8</span>
+                <span class='fraction'>7/8</span>
             </div>
         
             
             <div class='fl pad1y space-right2'>
-                <span class="strong">100% </span>
+                <span class="strong">91.66% </span>
                 <span class="quiet">Lines</span>
-                <span class='fraction'>24/24</span>
+                <span class='fraction'>22/24</span>
             </div>
         
             
@@ -234,7 +234,7 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">7x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -248,8 +248,8 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">1x</span>
-<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-no">&nbsp;</span>
+<span class="cline-any cline-no">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -268,17 +268,17 @@
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">8x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">8x</span>
-<span class="cline-any cline-neutral">&nbsp;</span>
-<span class="cline-any cline-yes">8x</span>
 <span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">6x</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
 <span class="cline-any cline-neutral">&nbsp;</span>
@@ -366,7 +366,7 @@ export class WC_PostCard {
         this.knowFor = this.postType === "person" ? knowForString : ""
     }
 &nbsp;
-    componentDidUpdate() {
+    componentDidLoad() {
         this.isFavorite = checkStoragePost(this.postType, this.postId)
     }
 &nbsp;
@@ -379,10 +379,10 @@ export class WC_PostCard {
         }
     }
 &nbsp;
-    @Listen("toggleLikeClick", { target: "body" })
-    likePostHandler(): void {
-        this.isFavorite = !this.isFavorite
-        storagePost(this.postType, this.postId)
+    @Listen("toggleLikeClick")
+<span class="fstat-no" title="function not covered" >    likePostHandler(</span>): void {
+<span class="cstat-no" title="statement not covered" >        this.isFavorite = !this.isFavorite</span>
+<span class="cstat-no" title="statement not covered" >        storagePost(this.postType, this.postId)</span>
     }
     
     @Event({
@@ -447,7 +447,7 @@ export class WC_PostCard {
 &nbsp;
                         {this.postType !== "person" &amp;&amp; &lt;time class="post-card__date"&gt;{this.date}&lt;/time&gt;}
                         
-                        &lt;h2 class={this.isFeatured ? <span class="branch-0 cbranch-no" title="branch not covered" >"post-card__title post-card__title--is-featured" </span>: "post-card__title"}&gt;
+                        &lt;h2 class={this.isFeatured ? "post-card__title post-card__title--is-featured" : "post-card__title"}&gt;
                             {this.data.title || this.data.name}
                         &lt;/h2&gt;
                         
@@ -455,7 +455,7 @@ export class WC_PostCard {
                             &lt;p class="post-card__description"&gt;{this.knowFor}&lt;/p&gt;
                         )}
                         {this.isFeatured &amp;&amp; (
-<span class="branch-1 cbranch-no" title="branch not covered" >                            &lt;p class="post-card__description"&gt;{this.data.overview}&lt;/p&gt;</span>
+                            &lt;p class="post-card__description"&gt;{this.data.overview}&lt;/p&gt;
                         )}
                     &lt;/div&gt;
                 &lt;/a&gt;
@@ -469,7 +469,7 @@ export class WC_PostCard {
             <div class='footer quiet pad2 space-top1 center small'>
                 Code coverage generated by
                 <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
-                at Thu Apr 07 2022 17:06:57 GMT-0500 (Colombia Standard Time)
+                at Fri Apr 08 2022 16:19:57 GMT-0500 (Colombia Standard Time)
             </div>
         <script src="../../prettify.js"></script>
         <script>

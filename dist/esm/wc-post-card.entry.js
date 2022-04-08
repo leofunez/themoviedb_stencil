@@ -1,4 +1,4 @@
-import { r as registerInstance, e as createEvent, h } from './index-29f0190e.js';
+import { r as registerInstance, c as createEvent, h } from './index-974bbbfc.js';
 import { c as checkStoragePost, s as storagePost } from './storage-post-24ff36cb.js';
 import { d as dateFormat } from './date-format-a9c5e372.js';
 
@@ -22,7 +22,7 @@ const WC_PostCard = class {
     const knowForString = ((_a = this.data.known_for) === null || _a === void 0 ? void 0 : _a.map((item) => item.title || item.name).join(", ")) || `${this.data.character}`;
     this.knowFor = this.postType === "person" ? knowForString : "";
   }
-  componentDidUpdate() {
+  componentDidLoad() {
     this.isFavorite = checkStoragePost(this.postType, this.postId);
   }
   // Methods

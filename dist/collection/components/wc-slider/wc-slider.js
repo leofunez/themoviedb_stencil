@@ -51,7 +51,9 @@ export class WC_Slider {
           h("div", { class: "posts-slider__background", style: styleBackgroundImage }),
           h("div", { class: "posts-slider__info" },
             post.media_type && h("span", { class: "posts-slider__type" }, post.media_type === "tv" ? "TV Show" : post.media_type),
-            h("h2", { class: "posts-slider__title" }, post.title || post.name),
+            h("h2", { class: "posts-slider__title" },
+              post.title,
+              post.name),
             h("p", { class: "posts-slider__description" }, post === null || post === void 0 ? void 0 : post.overview),
             h("wc-five-stars", { average: post.vote_average, size: "medium" }),
             h("wc-button", { "is-text": true, text: "Learn more \u2192", link: post.media_type === 'tv' ? 'tv-show/' + post.id : 'movie/' + post.id }))));

@@ -27,7 +27,7 @@ const WC_PostCard = /*@__PURE__*/ proxyCustomElement(class extends HTMLElement {
     const knowForString = ((_a = this.data.known_for) === null || _a === void 0 ? void 0 : _a.map((item) => item.title || item.name).join(", ")) || `${this.data.character}`;
     this.knowFor = this.postType === "person" ? knowForString : "";
   }
-  componentDidUpdate() {
+  componentDidLoad() {
     this.isFavorite = checkStoragePost(this.postType, this.postId);
   }
   // Methods
@@ -75,7 +75,7 @@ const WC_PostCard = /*@__PURE__*/ proxyCustomElement(class extends HTMLElement {
     "data": [32],
     "date": [32],
     "knowFor": [32]
-  }, [[16, "toggleLikeClick", "likePostHandler"]]]);
+  }, [[0, "toggleLikeClick", "likePostHandler"]]]);
 function defineCustomElement() {
   if (typeof customElements === "undefined") {
     return;
